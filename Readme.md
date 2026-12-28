@@ -210,8 +210,6 @@ Connection was restored after updating the inbound rule number 40 to allow 22 SS
 
 Downloaded and extracted compressed flow log files for analysis
 
-![IGW](Screenshots/Create&AttachIGW.png)
-
 ### 10. Investigate flow logs for SSH and REJECT
 
 ![Filter Flow Logs](Screenshots/DATEREJECT.png)
