@@ -206,7 +206,7 @@ Connection was restored after updating the inbound rule number 40 to allow 22 SS
 
 ![FL](Screenshots/DWNFL.png)
 
-![download FL](Screenshots\DWNLOAD-FL.png)
+![download FL](Screenshots/DWNLOAD-FL.png)
 
 Downloaded and extracted compressed flow log files for analysis
 
@@ -214,7 +214,7 @@ Downloaded and extracted compressed flow log files for analysis
 
 ### 10. Investigate flow logs for SSH and REJECT
 
-![Filter Flow Logs](Screenshots\DATEREJECT.png)
+![Filter Flow Logs](Screenshots/DATEREJECT.png)
 
 Filtered through the files using the grep command to isolate SSH rejected traffic. Picked a file ID to convert the timestamp from UNIX to a human readable format. 
 
